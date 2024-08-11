@@ -9,6 +9,8 @@
 - `-d, --designated`      process two designated chains in each model
 - `-e, --example`         show example usage
 
+---
+
 ### This tool has 3 modes:
 1. **Mode [-a --all]:** Process all chains in each model
    
@@ -55,6 +57,8 @@
    >"4ffb_A-AB_buried_residues.csv", "4ffb_B-AB_buried_residues.csv",  
    >"4ffb_A-AC_buried_residues.csv", "4ffb_C-AC_buried_residues.csv",  
    >"4ffb_B-BC_buried_residues.csv", "4ffb_C-BC_buried_residues.csv"
+
+---
 
 ### Note: 
 1. The PDB model name can not contain ".", "-", or "_", otherwise would cause error.
