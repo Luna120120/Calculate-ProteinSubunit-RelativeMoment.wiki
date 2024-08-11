@@ -171,6 +171,7 @@ where:
 - `i` --- the UniProt_Index of each PDB aa
 - `r` --- the ASA value of each PDB aa, when the data in the ABS column is not 0.0 and there is a corresponding UniProt aa for the PDB aa. (This is to make sure the calculation is based on the UniProt sequence, so any addition from the PDB sequence would not affect the calculation)
 
+---
 
 ### Note:
 
