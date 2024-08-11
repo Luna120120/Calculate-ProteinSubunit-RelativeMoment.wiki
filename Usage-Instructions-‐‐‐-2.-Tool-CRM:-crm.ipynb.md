@@ -4,6 +4,8 @@
 --- This file can be named as **uniport_seq.txt** by default  
 --- if working on different chains, it can be refilled with different UniPort sequences
 
+---
+
 ### Part 1: prepare data 
 **1.1** Input (extract) the data of "PDB index", "amino acid code", and "ASA value" of each residue in chain from the .csv file
    > e.g. Extract data from file 5w3f_A-AB.csv for PDB model 5w3f, chain A, in two-subunit complex AB  
